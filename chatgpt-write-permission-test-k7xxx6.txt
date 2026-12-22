@@ -1,0 +1,2 @@
+GitHub connector write permission test.
+Test file creation only. Do not merge.
