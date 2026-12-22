@@ -1,0 +1,3 @@
+GitHub connector write permission test.
+File creation and modification verified.
+Do not merge. This is a temporary permission test.
